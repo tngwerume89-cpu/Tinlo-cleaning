@@ -1,0 +1,1040 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TINLO CLEANING | Residential & Commercial Cleaning in Cheshire East</title>
+    <meta name="description" content="Trusted residential and commercial cleaning services in Winsford, Crewe, Alsager, Sandbach, Knutsford, Macclesfield & Cheshire East. Fully insured, vetted & eco-friendly options.">
+    
+    <!-- Google Fonts: Inter & Plus Jakarta Sans -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        heading: ['Plus Jakarta Sans', 'sans-serif'],
+                    },
+                    colors: {
+                        brand: {
+                            50: '#f0f7ff',
+                            100: '#e0effe',
+                            200: '#bae0fd',
+                            300: '#7cc8fb',
+                            400: '#38acf8',
+                            500: '#0e90e9',
+                            600: '#0272c7',
+                            700: '#035ba1',
+                            800: '#074d85',
+                            900: '#0c416e',
+                            950: '#082949',
+                        },
+                        mint: {
+                            50: '#ecfdf5',
+                            500: '#10b981',
+                            600: '#059669',
+                        }
+                    },
+                    boxShadow: {
+                        'soft': '0 10px 40px -10px rgba(2, 114, 199, 0.12)',
+                        'card': '0 4px 20px -2px rgba(15, 23, 42, 0.06)',
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        /* Custom subtle sparkle animation & clean UI utilities */
+        @keyframes floatSlow {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-6px); }
+        }
+        .animate-float {
+            animation: floatSlow 4s ease-in-out infinite;
+        }
+        .hero-pattern {
+            background-color: #f8fbff;
+            background-image: radial-gradient(#bae0fd 1px, transparent 1px);
+            background-size: 24px 24px;
+        }
+    </style>
+</head>
+<body class="font-sans text-slate-700 bg-white antialiased selection:bg-brand-600 selection:text-white">
+
+    <!-- Top Contact & Announcement Bar -->
+    <div class="bg-brand-950 text-white text-xs sm:text-sm py-2.5 px-4">
+        <div class="max-w-7xl mx-auto flex flex-col sm:flex-row justify-between items-center gap-2">
+            <div class="flex items-center gap-2 text-brand-200">
+                <i class="fa-solid fa-sparkles text-brand-400"></i>
+                <span>Serving Winsford, Crewe, Alsager, Sandbach, Knutsford & Macclesfield — <strong>7 Days a Week</strong></span>
+            </div>
+            <div class="flex items-center gap-4">
+                <a href="tel:+447979064139" class="hover:text-brand-300 transition flex items-center gap-1.5">
+                    <i class="fa-solid fa-phone text-brand-400"></i>
+                    <span>+44 7979 064139</span>
+                </a>
+                <span class="text-brand-700">|</span>
+                <a href="tel:+447581231929" class="hover:text-brand-300 transition flex items-center gap-1.5">
+                    <i class="fa-solid fa-phone text-brand-400"></i>
+                    <span>+44 7581 231929</span>
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Sticky Navigation Bar -->
+    <header class="sticky top-0 z-50 bg-white/95 backdrop-blur-md border-b border-slate-100 shadow-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <!-- Brand Logo -->
+                <a href="#" class="flex items-center gap-3 group">
+                    <div class="w-11 h-11 rounded-xl bg-gradient-to-br from-brand-500 to-brand-700 flex items-center justify-center text-white shadow-md group-hover:scale-105 transition-transform">
+                        <i class="fa-solid fa-sparkles text-xl"></i>
+                    </div>
+                    <div>
+                        <span class="font-heading font-extrabold text-xl sm:text-2xl tracking-tight text-brand-950 block leading-none">TINLO</span>
+                        <span class="font-heading font-bold text-xs tracking-[0.2em] text-brand-600 block mt-0.5">CLEANING</span>
+                    </div>
+                </a>
+
+                <!-- Desktop Navigation Links -->
+                <nav class="hidden lg:flex items-center gap-8 font-medium text-sm text-slate-600">
+                    <a href="#services" class="hover:text-brand-600 transition">Services</a>
+                    <a href="#quote" class="hover:text-brand-600 transition">Instant Quote</a>
+                    <a href="#areas" class="hover:text-brand-600 transition">Areas We Cover</a>
+                    <a href="#why-us" class="hover:text-brand-600 transition">Why Choose Us</a>
+                    <a href="#contact" class="hover:text-brand-600 transition">Contact</a>
+                </nav>
+
+                <!-- Desktop Action Buttons -->
+                <div class="hidden sm:flex items-center gap-3">
+                    <a href="https://wa.me/447979064139?text=Hi%20Tinlo%20Cleaning!%20I%20would%20like%20to%20enquire%20about%20a%20cleaning%20quote." target="_blank" rel="noopener" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-mint-50 text-mint-600 hover:bg-mint-500 hover:text-white font-semibold text-sm transition border border-mint-500/20">
+                        <i class="fa-brands fa-whatsapp text-lg"></i>
+                        <span>WhatsApp</span>
+                    </a>
+                    <a href="#quote" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-brand-600 hover:bg-brand-700 text-white font-semibold text-sm shadow-md shadow-brand-600/20 transition">
+                        <span>Get Free Quote</span>
+                        <i class="fa-solid fa-arrow-right text-xs"></i>
+                    </a>
+                </div>
+
+                <!-- Mobile Menu Button -->
+                <button id="mobile-menu-btn" aria-label="Toggle Menu" class="lg:hidden p-2.5 rounded-xl text-slate-700 hover:bg-slate-100 focus:outline-none">
+                    <i class="fa-solid fa-bars text-xl"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Dropdown Drawer -->
+        <div id="mobile-menu" class="hidden lg:hidden bg-white border-t border-slate-100 px-4 pt-3 pb-6 space-y-2 shadow-xl">
+            <a href="#services" class="mobile-nav-link block px-4 py-3 rounded-xl font-medium text-slate-700 hover:bg-brand-50 hover:text-brand-600">Services</a>
+            <a href="#quote" class="mobile-nav-link block px-4 py-3 rounded-xl font-medium text-slate-700 hover:bg-brand-50 hover:text-brand-600">Instant Quote Estimator</a>
+            <a href="#areas" class="mobile-nav-link block px-4 py-3 rounded-xl font-medium text-slate-700 hover:bg-brand-50 hover:text-brand-600">Areas We Cover</a>
+            <a href="#why-us" class="mobile-nav-link block px-4 py-3 rounded-xl font-medium text-slate-700 hover:bg-brand-50 hover:text-brand-600">Why Choose Us</a>
+            <a href="#contact" class="mobile-nav-link block px-4 py-3 rounded-xl font-medium text-slate-700 hover:bg-brand-50 hover:text-brand-600">Contact</a>
+            <div class="pt-3 grid grid-cols-2 gap-3">
+                <a href="https://wa.me/447979064139?text=Hi%20Tinlo%20Cleaning!%20I%20would%20like%20to%20book%20a%20clean." target="_blank" rel="noopener" class="flex items-center justify-center gap-2 py-3 px-4 rounded-xl bg-mint-500 text-white font-semibold text-sm">
+                    <i class="fa-brands fa-whatsapp text-lg"></i> WhatsApp
+                </a>
+                <a href="#quote" class="mobile-nav-link flex items-center justify-center gap-2 py-3 px-4 rounded-xl bg-brand-600 text-white font-semibold text-sm">
+                    Free Quote
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="relative hero-pattern overflow-hidden pt-10 pb-20 lg:py-24 border-b border-brand-100">
+        <!-- Decorative background blobs -->
+        <div class="absolute top-0 right-0 -translate-y-1/4 translate-x-1/4 w-[500px] h-[500px] bg-brand-200/40 rounded-full blur-3xl pointer-events-none"></div>
+        <div class="absolute bottom-0 left-0 translate-y-1/4 -translate-x-1/4 w-[400px] h-[400px] bg-sky-200/40 rounded-full blur-3xl pointer-events-none"></div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative">
+            <div class="grid lg:grid-cols-12 gap-12 items-center">
+                
+                <!-- Left Column: Copy & CTAs -->
+                <div class="lg:col-span-7 text-center lg:text-left">
+                    <div class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white border border-brand-200 shadow-sm text-brand-700 font-semibold text-xs sm:text-sm mb-6">
+                        <span class="w-2 h-2 rounded-full bg-mint-500 animate-pulse"></span>
+                        <span>Trusted Residential & Commercial Cleaners in Cheshire East</span>
+                    </div>
+
+                    <h1 class="font-heading font-extrabold text-4xl sm:text-5xl lg:text-6xl text-brand-950 tracking-tight leading-[1.12] mb-6">
+                        Spotless Homes & Workplaces Across <span class="text-transparent bg-clip-text bg-gradient-to-r from-brand-600 to-sky-500">Cheshire East</span>
+                    </h1>
+
+                    <p class="text-base sm:text-lg text-slate-600 leading-relaxed max-w-2xl mx-auto lg:mx-0 mb-8">
+                        From regular domestic housekeeping and deep end-of-tenancy cleans to reliable commercial office maintenance. Experience gleaming results with our vetted, friendly local team.
+                    </p>
+
+                    <!-- Primary Hero CTAs -->
+                    <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4 mb-10">
+                        <a href="#quote" class="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 px-8 py-4 rounded-2xl bg-brand-600 hover:bg-brand-700 text-white font-bold text-base shadow-lg shadow-brand-600/25 transition-all hover:-translate-y-0.5">
+                            <i class="fa-solid fa-calculator"></i>
+                            <span>Get a Free Instant Quote</span>
+                        </a>
+                        <a href="https://wa.me/447979064139?text=Hello%20Tinlo%20Cleaning!%20I%27d%20like%20a%20quote%20for%20cleaning%20services." target="_blank" rel="noopener" class="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 px-7 py-4 rounded-2xl bg-white hover:bg-mint-50 text-slate-800 border-2 border-slate-200 hover:border-mint-500 font-bold text-base shadow-sm transition-all">
+                            <i class="fa-brands fa-whatsapp text-mint-500 text-xl"></i>
+                            <span>Chat on WhatsApp</span>
+                        </a>
+                    </div>
+
+                    <!-- Trust Badges -->
+                    <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 max-w-2xl mx-auto lg:mx-0">
+                        <div class="flex items-center justify-center lg:justify-start gap-2.5 bg-white/80 backdrop-blur px-4 py-3 rounded-xl border border-slate-200/80">
+                            <i class="fa-solid fa-shield-halved text-brand-600 text-lg"></i>
+                            <span class="text-xs sm:text-sm font-semibold text-slate-800">Fully Insured & Vetted</span>
+                        </div>
+                        <div class="flex items-center justify-center lg:justify-start gap-2.5 bg-white/80 backdrop-blur px-4 py-3 rounded-xl border border-slate-200/80">
+                            <i class="fa-solid fa-leaf text-mint-500 text-lg"></i>
+                            <span class="text-xs sm:text-sm font-semibold text-slate-800">Eco-Friendly Options</span>
+                        </div>
+                        <div class="flex items-center justify-center lg:justify-start gap-2.5 bg-white/80 backdrop-blur px-4 py-3 rounded-xl border border-slate-200/80">
+                            <i class="fa-solid fa-calendar-check text-brand-600 text-lg"></i>
+                            <span class="text-xs sm:text-sm font-semibold text-slate-800">Available 7 Days a Week</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Column: Visual Showcase Card -->
+                <div class="lg:col-span-5 relative">
+                    <div class="relative rounded-3xl overflow-hidden shadow-2xl border-4 border-white bg-brand-100 aspect-[4/4] sm:aspect-[16/11] lg:aspect-[4/4.3]">
+                        <img 
+                            src="https://images.unsplash.com/photo-1581578731548-c64695cc6952?auto=format&fit=crop&w=900&q=80" 
+                            alt="Spotless modern bright kitchen cleaned by Tinlo Cleaning" 
+                            onerror="this.onerror=null;this.src='https://placehold.co/800x850/0272c7/ffffff?text=TINLO+CLEANING+%E2%9C%A8';"
+                            class="w-full h-full object-cover"
+                        >
+                        <div class="absolute inset-0 bg-gradient-to-t from-brand-950/75 via-transparent to-transparent"></div>
+                        
+                        <!-- Bottom overlay badge inside photo -->
+                        <div class="absolute bottom-5 left-5 right-5 bg-white/95 backdrop-blur-md p-4 rounded-2xl shadow-lg flex items-center justify-between gap-4">
+                            <div>
+                                <div class="flex items-center gap-1 text-amber-400 text-xs mb-1">
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <span class="text-slate-600 font-semibold ml-1">5.0 Local Rating</span>
+                                </div>
+                                <p class="font-heading font-bold text-brand-950 text-sm sm:text-base">100% Satisfaction Guarantee</p>
+                                <p class="text-xs text-slate-500">Winsford • Crewe • Sandbach • Knutsford</p>
+                            </div>
+                            <a href="#quote" class="shrink-0 w-11 h-11 rounded-xl bg-brand-600 hover:bg-brand-700 text-white flex items-center justify-center transition">
+                                <i class="fa-solid fa-arrow-right"></i>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Floating Quick Call Pill -->
+                    <div class="hidden sm:flex animate-float absolute -top-5 -left-6 bg-white px-4 py-3 rounded-2xl shadow-soft border border-brand-100 items-center gap-3">
+                        <div class="w-10 h-10 rounded-full bg-brand-50 text-brand-600 flex items-center justify-center">
+                            <i class="fa-solid fa-phone-volume"></i>
+                        </div>
+                        <div>
+                            <p class="text-[11px] uppercase tracking-wider font-bold text-slate-400">Fast Local Booking</p>
+                            <a href="tel:+447979064139" class="font-heading font-bold text-sm text-brand-950 hover:text-brand-600">+44 7979 064139</a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-20 lg:py-28 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <span class="text-brand-600 font-bold text-xs uppercase tracking-widest bg-brand-50 px-3.5 py-1.5 rounded-full">Our Cleaning Services</span>
+                <h2 class="font-heading font-extrabold text-3xl sm:text-4xl text-brand-950 mt-4 mb-4">Tailored Cleaning Solutions for Every Space</h2>
+                <p class="text-slate-600 text-base sm:text-lg">Whether you need weekly home upkeep, a thorough end-of-tenancy handover, or commercial office hygiene, Tinlo Cleaning delivers sparkling standards every time.</p>
+            </div>
+
+            <!-- Services Grid -->
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                
+                <!-- Service 1: Regular & One-Off Residential -->
+                <div class="group bg-white rounded-3xl border border-slate-200/90 p-7 shadow-card hover:shadow-soft hover:border-brand-300 transition-all flex flex-col justify-between">
+                    <div>
+                        <div class="w-14 h-14 rounded-2xl bg-brand-50 text-brand-600 group-hover:bg-brand-600 group-hover:text-white flex items-center justify-center text-2xl transition-colors mb-6">
+                            <i class="fa-solid fa-house-chimney-window"></i>
+                        </div>
+                        <h3 class="font-heading font-bold text-xl text-brand-950 mb-3">Regular & One-Off Home Cleaning</h3>
+                        <p class="text-slate-600 text-sm leading-relaxed mb-5">
+                            Keep your home fresh and stress-free with weekly, fortnightly, or one-off domestic cleaning. We dust, vacuum, mop, sanitize kitchens & bathrooms, and polish surfaces to perfection.
+                        </p>
+                        <ul class="space-y-2 text-xs sm:text-sm text-slate-600 mb-6">
+                            <li class="flex items-center gap-2"><i class="fa-solid fa-check text-brand-600"></i> Kitchens, bathrooms & living areas</li>
+                            <li class="flex items-center gap-2"><i class="fa-solid fa-check text-brand-600"></i> Flexible weekly, bi-weekly or one-off</li>
+                            <li class="flex items-center gap-2"><i class="fa-solid fa-check text-brand-600"></i> Same trusted cleaner every visit</li>
+                        </ul>
+                    </div>
+                    <button onclick="selectServiceAndScroll('Residential', 'Regular Clean')" class="w-full py-3 px-4 rounded-xl bg-brand-50 hover:bg-brand-600 text-brand-700 hover:text-white font-semibold text-sm transition flex items-center justify-center gap-2">
+                        <span>Quote This Service</span>
+                        <i class="fa-solid fa-arrow-right text-xs"></i>
+                    </button>
+                </div>
+
+                <!-- Service 2: Commercial & Office Cleaning -->
+                <div class="group bg-white rounded-3xl border border-slate-200/90 p-7 shadow-card hover:shadow-soft hover:border-brand-300 transition-all flex flex-col justify-between">
+                    <div>
+                        <div class="w-14 h-14 rounded-2xl bg-brand-50 text-brand-600 group-hover:bg-brand-600 group-hover:text-white flex items-center justify-center text-2xl transition-colors mb-6">
+                            <i class="fa-solid fa-building"></i>
+                        </div>
+                        <h3 class="font-heading font-bold text-xl text-brand-950 mb-3">Commercial & Office Cleaning</h3>
+                        <p class="text-slate-600 text-sm leading-relaxed mb-5">
+                            Create a hygienic, welcoming environment for staff and clients. We clean offices, retail units, clinics, and commercial premises across Cheshire East with out-of-hours scheduling.
+                        </p>
+                        <ul class="space-y-2 text-xs sm:text-sm text-slate-600 mb-6">
+                            <li class="flex items-center gap-2"><i class="fa-solid fa-check text-brand-600"></i> Desks, washrooms, breakrooms & floors</li>
+                            <li class="flex items-center gap-2"><i class="fa-solid fa-check text-brand-600"></i> Early morning, evening & weekend slots</li>
+                            <li class="flex items-center gap-2"><i class="fa-solid fa-check text-brand-600"></i> Fully insured & vetted staff</li>
+                        </ul>
+                    </div>
+                    <button onclick="selectServiceAndScroll('Commercial', 'Commercial Clean')" class="w-full py-3 px-4 rounded-xl bg-brand-50 hover:bg-brand-600 text-brand-700 hover:text-white font-semibold text-sm transition flex items-center justify-center gap-2">
+                        <span>Quote This Service</span>
+                        <i class="fa-solid fa-arrow-right text-xs"></i>
+                    </button>
+                </div>
+
+                <!-- Service 3: Deep Cleans -->
+                <div class="group bg-white rounded-3xl border border-slate-200/90 p-7 shadow-card hover:shadow-soft hover:border-brand-300 transition-all flex flex-col justify-between">
+                    <div>
+                        <div class="w-14 h-14 rounded-2xl bg-brand-50 text-brand-600 group-hover:bg-brand-600 group-hover:text-white flex items-center justify-center text-2xl transition-colors mb-6">
+                            <i class="fa-solid fa-spray-can-sparkles"></i>
+                        </div>
+                        <h3 class="font-heading font-bold text-xl text-brand-950 mb-3">Intensive Deep Cleaning</h3>
+                        <p class="text-slate-600 text-sm leading-relaxed mb-5">
+                            A top-to-bottom intensive scrub targeting hidden grime, limescale, skirting boards, doors, tiles, and neglected corners. Ideal for spring cleans, post-renovation, or pre-event refreshes.
+                        </p>
+                        <ul class="space-y-2 text-xs sm:text-sm text-slate-600 mb-6">
+                            <li class="flex items-center gap-2"><i class="fa-solid fa-check text-brand-600"></i> Limescale removal & tile descaling</li>
+                            <li class="flex items-center gap-2"><i class="fa-solid fa-check text-brand-600"></i> Skirting boards, radiators & woodwork</li>
+                            <li class="flex items-center gap-2"><i class="fa-solid fa-check text-brand-600"></i> Eco-friendly non-toxic options available</li>
+                        </ul>
+                    </div>
+                    <button onclick="selectServiceAndScroll('Residential', 'Deep Clean')" class="w-full py-3 px-4 rounded-xl bg-brand-50 hover:bg-brand-600 text-brand-700 hover:text-white font-semibold text-sm transition flex items-center justify-center gap-2">
+                        <span>Quote This Service</span>
+                        <i class="fa-solid fa-arrow-right text-xs"></i>
+                    </button>
+                </div>
+
+                <!-- Service 4: End of Tenancy Cleaning -->
+                <div class="group bg-white rounded-3xl border border-slate-200/90 p-7 shadow-card hover:shadow-soft hover:border-brand-300 transition-all flex flex-col justify-between">
+                    <div>
+                        <div class="w-14 h-14 rounded-2xl bg-brand-50 text-brand-600 group-hover:bg-brand-600 group-hover:text-white flex items-center justify-center text-2xl transition-colors mb-6">
+                            <i class="fa-solid fa-key"></i>
+                        </div>
+                        <h3 class="font-heading font-bold text-xl text-brand-950 mb-3">End of Tenancy Cleaning</h3>
+                        <p class="text-slate-600 text-sm leading-relaxed mb-5">
+                            Moving out or preparing a rental property for new tenants? Our agency-approved checklist covers every cupboard, appliance, fixture, and floor to help secure your full deposit back.
+                        </p>
+                        <ul class="space-y-2 text-xs sm:text-sm text-slate-600 mb-6">
+                            <li class="flex items-center gap-2"><i class="fa-solid fa-check text-brand-600"></i> Letting-agent & landlord checklist</li>
+                            <li class="flex items-center gap-2"><i class="fa-solid fa-check text-brand-600"></i> Inside cupboards, wardrobes & drawers</li>
+                            <li class="flex items-center gap-2"><i class="fa-solid fa-check text-brand-600"></i> Fast turnaround 7 days a week</li>
+                        </ul>
+                    </div>
+                    <button onclick="selectServiceAndScroll('Residential', 'End of Tenancy')" class="w-full py-3 px-4 rounded-xl bg-brand-50 hover:bg-brand-600 text-brand-700 hover:text-white font-semibold text-sm transition flex items-center justify-center gap-2">
+                        <span>Quote This Service</span>
+                        <i class="fa-solid fa-arrow-right text-xs"></i>
+                    </button>
+                </div>
+
+                <!-- Service 5: Carpet & Upholstery Cleaning -->
+                <div class="group bg-white rounded-3xl border border-slate-200/90 p-7 shadow-card hover:shadow-soft hover:border-brand-300 transition-all flex flex-col justify-between">
+                    <div>
+                        <div class="w-14 h-14 rounded-2xl bg-brand-50 text-brand-600 group-hover:bg-brand-600 group-hover:text-white flex items-center justify-center text-2xl transition-colors mb-6">
+                            <i class="fa-solid fa-rug"></i>
+                        </div>
+                        <h3 class="font-heading font-bold text-xl text-brand-950 mb-3">Professional Carpet Cleaning</h3>
+                        <p class="text-slate-600 text-sm leading-relaxed mb-5">
+                            Revitalize tired carpets and rugs with deep hot-water extraction. We lift stubborn stains, eliminate pet odours, and remove embedded allergens for soft, fresh, fast-drying floors.
+                        </p>
+                        <ul class="space-y-2 text-xs sm:text-sm text-slate-600 mb-6">
+                            <li class="flex items-center gap-2"><i class="fa-solid fa-check text-brand-600"></i> Deep stain & odour neutralisation</li>
+                            <li class="flex items-center gap-2"><i class="fa-solid fa-check text-brand-600"></i> Safe for children, pets & delicate fibres</li>
+                            <li class="flex items-center gap-2"><i class="fa-solid fa-check text-brand-600"></i> Residential & commercial carpets</li>
+                        </ul>
+                    </div>
+                    <button onclick="selectServiceAndScroll('Residential', 'Carpet Cleaning')" class="w-full py-3 px-4 rounded-xl bg-brand-50 hover:bg-brand-600 text-brand-700 hover:text-white font-semibold text-sm transition flex items-center justify-center gap-2">
+                        <span>Quote This Service</span>
+                        <i class="fa-solid fa-arrow-right text-xs"></i>
+                    </button>
+                </div>
+
+                <!-- Custom Package CTA Card -->
+                <div class="bg-gradient-to-br from-brand-700 to-brand-950 rounded-3xl p-7 text-white shadow-xl flex flex-col justify-between relative overflow-hidden">
+                    <div class="absolute -right-8 -bottom-8 text-brand-600/20 text-9xl pointer-events-none">
+                        <i class="fa-solid fa-sparkles"></i>
+                    </div>
+                    <div class="relative">
+                        <span class="inline-block px-3 py-1 rounded-full bg-white/15 text-brand-200 text-xs font-semibold mb-4">Bespoke Packages</span>
+                        <h3 class="font-heading font-bold text-2xl mb-3">Need a Custom Clean?</h3>
+                        <p class="text-brand-100 text-sm leading-relaxed mb-6">
+                            Combine services—such as an End of Tenancy clean with full Carpet Cleaning—or arrange a tailored commercial contract in Cheshire East. Get an instant estimate or message us directly.
+                        </p>
+                    </div>
+                    <div class="relative space-y-3">
+                        <a href="#quote" class="block w-full py-3.5 px-4 rounded-xl bg-white text-brand-900 hover:bg-brand-50 font-bold text-sm text-center transition">
+                            Build Instant Quote
+                        </a>
+                        <a href="tel:+447979064139" class="block w-full py-3 px-4 rounded-xl bg-brand-800/80 hover:bg-brand-800 text-white border border-brand-600 font-semibold text-sm text-center transition">
+                            <i class="fa-solid fa-phone mr-1.5"></i> Call +44 7979 064139
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Interactive Instant Quote Estimator & Booking Form -->
+    <section id="quote" class="py-20 lg:py-28 bg-brand-50/70 border-y border-brand-100">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-12">
+                <span class="text-brand-600 font-bold text-xs uppercase tracking-widest bg-white px-3.5 py-1.5 rounded-full border border-brand-200">Instant Online Estimator</span>
+                <h2 class="font-heading font-extrabold text-3xl sm:text-4xl text-brand-950 mt-4 mb-3">Get Your Free Quote in Seconds</h2>
+                <p class="text-slate-600 text-base">Customise your cleaning requirements below to see an instant guide price, then send your booking request directly via WhatsApp or Email.</p>
+            </div>
+
+            <div class="bg-white rounded-3xl shadow-soft border border-brand-100 overflow-hidden">
+                <div class="grid lg:grid-cols-12">
+                    
+                    <!-- Left Side: Interactive Form Controls (7 cols) -->
+                    <div class="lg:col-span-7 p-6 sm:p-10 space-y-6">
+                        
+                        <!-- Step 1: Property Type -->
+                        <div>
+                            <label class="block font-heading font-bold text-sm text-brand-950 mb-2.5">1. Property Type</label>
+                            <div class="grid grid-cols-2 gap-3">
+                                <button type="button" id="btn-prop-res" onclick="setPropertyType('Residential')" class="prop-btn active py-3.5 px-4 rounded-xl border-2 border-brand-600 bg-brand-50 text-brand-800 font-bold text-sm flex items-center justify-center gap-2 transition">
+                                    <i class="fa-solid fa-house"></i>
+                                    <span>Residential Home</span>
+                                </button>
+                                <button type="button" id="btn-prop-com" onclick="setPropertyType('Commercial')" class="prop-btn py-3.5 px-4 rounded-xl border-2 border-slate-200 bg-white text-slate-600 hover:border-brand-300 font-bold text-sm flex items-center justify-center gap-2 transition">
+                                    <i class="fa-solid fa-building"></i>
+                                    <span>Commercial / Office</span>
+                                </button>
+                            </div>
+                        </div>
+
+                        <!-- Step 2: Service Type & Town -->
+                        <div class="grid sm:grid-cols-2 gap-4">
+                            <div>
+                                <label for="service-select" class="block font-heading font-bold text-sm text-brand-950 mb-2">2. Service Required</label>
+                                <select id="service-select" onchange="calculateQuote()" class="w-full rounded-xl border border-slate-300 bg-white px-4 py-3 text-sm font-medium text-slate-800 focus:border-brand-600 focus:ring-2 focus:ring-brand-600/20 outline-none">
+                                    <option value="Regular Clean">Regular / One-Off Clean</option>
+                                    <option value="Deep Clean">Deep Clean</option>
+                                    <option value="End of Tenancy">End of Tenancy Clean</option>
+                                    <option value="Carpet Cleaning">Carpet Cleaning</option>
+                                    <option value="Commercial Clean">Commercial / Office Clean</option>
+                                </select>
+                            </div>
+
+                            <div>
+                                <label for="town-select" class="block font-heading font-bold text-sm text-brand-950 mb-2">3. Your Town / Area</label>
+                                <select id="town-select" onchange="calculateQuote()" class="w-full rounded-xl border border-slate-300 bg-white px-4 py-3 text-sm font-medium text-slate-800 focus:border-brand-600 focus:ring-2 focus:ring-brand-600/20 outline-none">
+                                    <option value="Winsford">Winsford</option>
+                                    <option value="Crewe">Crewe</option>
+                                    <option value="Alsager">Alsager</option>
+                                    <option value="Sandbach">Sandbach</option>
+                                    <option value="Knutsford">Knutsford</option>
+                                    <option value="Macclesfield">Macclesfield</option>
+                                    <option value="Other Cheshire East">Other Cheshire East Area</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <!-- Step 3: Number of Bedrooms / Rooms -->
+                        <div>
+                            <div class="flex justify-between items-center mb-2">
+                                <label for="rooms-range" id="rooms-label" class="font-heading font-bold text-sm text-brand-950">4. Number of Bedrooms / Main Rooms</label>
+                                <span id="rooms-display" class="px-3 py-1 rounded-lg bg-brand-100 text-brand-800 font-bold text-sm">2 Bedrooms</span>
+                            </div>
+                            <input type="range" id="rooms-range" min="1" max="6" value="2" oninput="calculateQuote()" class="w-full h-2.5 bg-slate-200 rounded-lg appearance-none cursor-pointer accent-brand-600">
+                            <div class="flex justify-between text-xs text-slate-400 mt-1.5 font-medium">
+                                <span>1</span>
+                                <span>2</span>
+                                <span>3</span>
+                                <span>4</span>
+                                <span>5</span>
+                                <span>6+</span>
+                            </div>
+                        </div>
+
+                        <!-- Step 4: Optional Add-Ons -->
+                        <div>
+                            <label class="block font-heading font-bold text-sm text-brand-950 mb-2.5">5. Optional Extras</label>
+                            <div class="grid sm:grid-cols-3 gap-3">
+                                <label class="cursor-pointer border border-slate-200 hover:border-brand-400 rounded-xl p-3 flex items-start gap-2.5 transition has-[:checked]:border-brand-600 has-[:checked]:bg-brand-50/70">
+                                    <input type="checkbox" id="addon-eco" value="Eco-Friendly Products" onchange="calculateQuote()" class="mt-0.5 rounded text-brand-600 focus:ring-brand-500">
+                                    <div class="text-xs">
+                                        <span class="font-bold text-slate-800 block">Eco-Friendly</span>
+                                        <span class="text-mint-600 font-semibold">Free Option</span>
+                                    </div>
+                                </label>
+
+                                <label class="cursor-pointer border border-slate-200 hover:border-brand-400 rounded-xl p-3 flex items-start gap-2.5 transition has-[:checked]:border-brand-600 has-[:checked]:bg-brand-50/70">
+                                    <input type="checkbox" id="addon-oven" value="Deep Oven Clean" onchange="calculateQuote()" class="mt-0.5 rounded text-brand-600 focus:ring-brand-500">
+                                    <div class="text-xs">
+                                        <span class="font-bold text-slate-800 block">Oven Deep Clean</span>
+                                        <span class="text-slate-500">+£35</span>
+                                    </div>
+                                </label>
+
+                                <label class="cursor-pointer border border-slate-200 hover:border-brand-400 rounded-xl p-3 flex items-start gap-2.5 transition has-[:checked]:border-brand-600 has-[:checked]:bg-brand-50/70">
+                                    <input type="checkbox" id="addon-windows" value="Inside Fridge & Windows" onchange="calculateQuote()" class="mt-0.5 rounded text-brand-600 focus:ring-brand-500">
+                                    <div class="text-xs">
+                                        <span class="font-bold text-slate-800 block">Fridge & Windows</span>
+                                        <span class="text-slate-500">+£25</span>
+                                    </div>
+                                </label>
+                            </div>
+                        </div>
+
+                        <!-- Step 5: Customer Details -->
+                        <div class="pt-2 border-t border-slate-100 grid sm:grid-cols-2 gap-4">
+                            <div>
+                                <label for="cust-name" class="block text-xs font-bold text-slate-700 mb-1">Your Name *</label>
+                                <input type="text" id="cust-name" placeholder="e.g. Sarah Jenkins" class="w-full rounded-xl border border-slate-300 px-4 py-2.5 text-sm focus:border-brand-600 focus:ring-2 focus:ring-brand-600/20 outline-none">
+                            </div>
+                            <div>
+                                <label for="cust-phone" class="block text-xs font-bold text-slate-700 mb-1">Phone / WhatsApp Number *</label>
+                                <input type="tel" id="cust-phone" placeholder="e.g. 07700 900077" class="w-full rounded-xl border border-slate-300 px-4 py-2.5 text-sm focus:border-brand-600 focus:ring-2 focus:ring-brand-600/20 outline-none">
+                            </div>
+                            <div class="sm:col-span-2">
+                                <label for="cust-notes" class="block text-xs font-bold text-slate-700 mb-1">Preferred Day / Extra Details (Optional)</label>
+                                <input type="text" id="cust-notes" placeholder="e.g. Friday morning, postcode CW7, or specific requests" class="w-full rounded-xl border border-slate-300 px-4 py-2.5 text-sm focus:border-brand-600 focus:ring-2 focus:ring-brand-600/20 outline-none">
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Right Side: Live Estimate Summary & Instant Send Actions (5 cols) -->
+                    <div class="lg:col-span-5 bg-gradient-to-b from-brand-900 to-brand-950 text-white p-6 sm:p-10 flex flex-col justify-between">
+                        <div>
+                            <div class="flex items-center justify-between border-b border-brand-800 pb-4 mb-6">
+                                <span class="text-xs uppercase tracking-widest font-bold text-brand-300">Estimated Guide Price</span>
+                                <span class="px-2.5 py-1 rounded-full bg-mint-500/20 text-mint-400 text-xs font-semibold">No Obligation</span>
+                            </div>
+
+                            <div class="mb-6">
+                                <div class="flex items-baseline gap-2">
+                                    <span id="price-estimate" class="font-heading font-extrabold text-5xl text-white">£55</span>
+                                    <span class="text-brand-300 text-sm">approx. guide</span>
+                                </div>
+                                <p class="text-xs text-brand-300 mt-1.5">Final exact quote confirmed promptly upon review.</p>
+                            </div>
+
+                            <!-- Summary Breakdown -->
+                            <div class="bg-brand-900/70 rounded-2xl p-4 border border-brand-800 space-y-2.5 text-sm mb-8">
+                                <div class="flex justify-between">
+                                    <span class="text-brand-300">Property:</span>
+                                    <span id="summary-prop" class="font-semibold">Residential</span>
+                                </div>
+                                <div class="flex justify-between">
+                                    <span class="text-brand-300">Service:</span>
+                                    <span id="summary-service" class="font-semibold">Regular Clean</span>
+                                </div>
+                                <div class="flex justify-between">
+                                    <span class="text-brand-300">Size:</span>
+                                    <span id="summary-rooms" class="font-semibold">2 Bedrooms</span>
+                                </div>
+                                <div class="flex justify-between">
+                                    <span class="text-brand-300">Location:</span>
+                                    <span id="summary-town" class="font-semibold">Winsford</span>
+                                </div>
+                                <div class="flex justify-between">
+                                    <span class="text-brand-300">Add-ons:</span>
+                                    <span id="summary-addons" class="font-semibold text-right">None</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Action Buttons -->
+                        <div class="space-y-3">
+                            <button type="button" onclick="sendViaWhatsApp('447979064139')" class="w-full py-3.5 px-5 rounded-xl bg-mint-500 hover:bg-mint-600 text-white font-bold text-sm shadow-lg transition flex items-center justify-center gap-2">
+                                <i class="fa-brands fa-whatsapp text-xl"></i>
+                                <span>Send Quote via WhatsApp</span>
+                            </button>
+
+                            <button type="button" onclick="sendViaEmail()" class="w-full py-3.5 px-5 rounded-xl bg-brand-600 hover:bg-brand-500 text-white font-bold text-sm transition flex items-center justify-center gap-2">
+                                <i class="fa-solid fa-envelope"></i>
+                                <span>Send Quote via Email</span>
+                            </button>
+
+                            <div class="text-center pt-2">
+                                <p class="text-xs text-brand-300">
+                                    Prefer to text line 2? 
+                                    <button type="button" onclick="sendViaWhatsApp('447581231929')" class="underline text-white hover:text-brand-200 font-semibold ml-1">WhatsApp +44 7581 231929</button>
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- Interactive Feedback Toast Box -->
+            <div id="feedback-box" class="hidden mt-6 p-4 rounded-2xl bg-mint-50 border border-mint-500/30 text-slate-800 flex items-center justify-between gap-4 max-w-2xl mx-auto shadow-sm">
+                <div class="flex items-center gap-3">
+                    <i class="fa-solid fa-circle-check text-mint-600 text-xl"></i>
+                    <p id="feedback-text" class="text-sm font-medium"></p>
+                </div>
+                <button onclick="document.getElementById('feedback-box').classList.add('hidden')" class="text-slate-400 hover:text-slate-600">
+                    <i class="fa-solid fa-xmark"></i>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Service Areas Section -->
+    <section id="areas" class="py-20 lg:py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-12 gap-12 items-center">
+                <div class="lg:col-span-5">
+                    <span class="text-brand-600 font-bold text-xs uppercase tracking-widest bg-brand-50 px-3.5 py-1.5 rounded-full">Local Coverage</span>
+                    <h2 class="font-heading font-extrabold text-3xl sm:text-4xl text-brand-950 mt-4 mb-4">Proudly Serving Cheshire East</h2>
+                    <p class="text-slate-600 text-base leading-relaxed mb-6">
+                        Based right in the heart of Cheshire, our mobile cleaning teams provide prompt, dependable service across Winsford, Crewe, Alsager, Sandbach, Knutsford, Macclesfield, and surrounding villages.
+                    </p>
+                    <div id="area-detail-card" class="p-5 rounded-2xl bg-brand-50 border border-brand-100">
+                        <div class="flex items-center gap-2 text-brand-700 font-heading font-bold text-base mb-1">
+                            <i class="fa-solid fa-location-dot"></i>
+                            <span id="active-town-title">Winsford & Surrounding Areas</span>
+                        </div>
+                        <p id="active-town-desc" class="text-sm text-slate-600">
+                            Rapid same-week availability for residential homes, end-of-tenancy cleans, and commercial units in Winsford (CW7). Click any town pill to select it for your quote!
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Interactive Town Cards -->
+                <div class="lg:col-span-7">
+                    <div class="grid grid-cols-2 sm:grid-cols-3 gap-4">
+                        <button type="button" onclick="selectTown('Winsford', 'Rapid same-week availability for residential homes, end-of-tenancy cleans, and commercial units in Winsford (CW7).')" class="town-card active group p-5 rounded-2xl border-2 border-brand-600 bg-brand-50/60 text-left transition hover:shadow-md">
+                            <div class="w-10 h-10 rounded-xl bg-brand-600 text-white flex items-center justify-center mb-3">
+                                <i class="fa-solid fa-location-dot"></i>
+                            </div>
+                            <h3 class="font-heading font-bold text-brand-950 text-lg">Winsford</h3>
+                            <p class="text-xs text-slate-500 mt-0.5">CW7 • Home & Office</p>
+                        </button>
+
+                        <button type="button" onclick="selectTown('Crewe', 'Full domestic housekeeping, deep cleaning, and commercial contracts available 7 days a week across Crewe (CW1, CW2).')" class="town-card group p-5 rounded-2xl border-2 border-slate-200 hover:border-brand-400 bg-white text-left transition hover:shadow-md">
+                            <div class="w-10 h-10 rounded-xl bg-brand-50 text-brand-600 group-hover:bg-brand-600 group-hover:text-white flex items-center justify-center mb-3 transition">
+                                <i class="fa-solid fa-location-dot"></i>
+                            </div>
+                            <h3 class="font-heading font-bold text-brand-950 text-lg">Crewe</h3>
+                            <p class="text-xs text-slate-500 mt-0.5">CW1 / CW2 • All Services</p>
+                        </button>
+
+                        <button type="button" onclick="selectTown('Alsager', 'Trusted local cleaners serving family homes, student lets, and local businesses throughout Alsager (ST7).')" class="town-card group p-5 rounded-2xl border-2 border-slate-200 hover:border-brand-400 bg-white text-left transition hover:shadow-md">
+                            <div class="w-10 h-10 rounded-xl bg-brand-50 text-brand-600 group-hover:bg-brand-600 group-hover:text-white flex items-center justify-center mb-3 transition">
+                                <i class="fa-solid fa-location-dot"></i>
+                            </div>
+                            <h3 class="font-heading font-bold text-brand-950 text-lg">Alsager</h3>
+                            <p class="text-xs text-slate-500 mt-0.5">ST7 • Home & Tenancy</p>
+                        </button>
+
+                        <button type="button" onclick="selectTown('Sandbach', 'Regular weekly cleans, carpet extraction, and deep sanitisation for properties in Sandbach (CW11).')" class="town-card group p-5 rounded-2xl border-2 border-slate-200 hover:border-brand-400 bg-white text-left transition hover:shadow-md">
+                            <div class="w-10 h-10 rounded-xl bg-brand-50 text-brand-600 group-hover:bg-brand-600 group-hover:text-white flex items-center justify-center mb-3 transition">
+                                <i class="fa-solid fa-location-dot"></i>
+                            </div>
+                            <h3 class="font-heading font-bold text-brand-950 text-lg">Sandbach</h3>
+                            <p class="text-xs text-slate-500 mt-0.5">CW11 • Home & Carpet</p>
+                        </button>
+
+                        <button type="button" onclick="selectTown('Knutsford', 'Discreet, thorough residential housekeeping and boutique commercial cleaning across Knutsford (WA16).')" class="town-card group p-5 rounded-2xl border-2 border-slate-200 hover:border-brand-400 bg-white text-left transition hover:shadow-md">
+                            <div class="w-10 h-10 rounded-xl bg-brand-50 text-brand-600 group-hover:bg-brand-600 group-hover:text-white flex items-center justify-center mb-3 transition">
+                                <i class="fa-solid fa-location-dot"></i>
+                            </div>
+                            <h3 class="font-heading font-bold text-brand-950 text-lg">Knutsford</h3>
+                            <p class="text-xs text-slate-500 mt-0.5">WA16 • Luxury & Office</p>
+                        </button>
+
+                        <button type="button" onclick="selectTown('Macclesfield', 'Comprehensive residential, end-of-tenancy, and office cleaning teams covering Macclesfield (SK10, SK11).')" class="town-card group p-5 rounded-2xl border-2 border-slate-200 hover:border-brand-400 bg-white text-left transition hover:shadow-md">
+                            <div class="w-10 h-10 rounded-xl bg-brand-50 text-brand-600 group-hover:bg-brand-600 group-hover:text-white flex items-center justify-center mb-3 transition">
+                                <i class="fa-solid fa-location-dot"></i>
+                            </div>
+                            <h3 class="font-heading font-bold text-brand-950 text-lg">Macclesfield</h3>
+                            <p class="text-xs text-slate-500 mt-0.5">SK10 / SK11 • Cheshire East</p>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Tinlo Cleaning Section -->
+    <section id="why-us" class="py-20 lg:py-24 bg-slate-50 border-t border-slate-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <span class="text-brand-600 font-bold text-xs uppercase tracking-widest bg-white px-3.5 py-1.5 rounded-full border border-slate-200">The Tinlo Difference</span>
+                <h2 class="font-heading font-extrabold text-3xl sm:text-4xl text-brand-950 mt-4 mb-4">Why Cheshire East Chooses Tinlo Cleaning</h2>
+                <p class="text-slate-600 text-base">We treat every home and workplace with genuine care, punctuality, and attention to detail.</p>
+            </div>
+
+            <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                <!-- Pillar 1 -->
+                <div class="bg-white p-7 rounded-3xl border border-slate-200/80 shadow-card">
+                    <div class="w-12 h-12 rounded-2xl bg-brand-50 text-brand-600 flex items-center justify-center text-xl mb-5">
+                        <i class="fa-solid fa-user-shield"></i>
+                    </div>
+                    <h3 class="font-heading font-bold text-lg text-brand-950 mb-2">Fully Insured & Vetted</h3>
+                    <p class="text-sm text-slate-600 leading-relaxed">
+                        Complete peace of mind. Every cleaner is background-checked, thoroughly trained, and covered by comprehensive public liability insurance.
+                    </p>
+                </div>
+
+                <!-- Pillar 2 -->
+                <div class="bg-white p-7 rounded-3xl border border-slate-200/80 shadow-card">
+                    <div class="w-12 h-12 rounded-2xl bg-mint-50 text-mint-600 flex items-center justify-center text-xl mb-5">
+                        <i class="fa-solid fa-seedling"></i>
+                    </div>
+                    <h3 class="font-heading font-bold text-lg text-brand-950 mb-2">Eco-Friendly Options</h3>
+                    <p class="text-sm text-slate-600 leading-relaxed">
+                        Prefer non-toxic, biodegradable products? Just let us know—we offer pet-safe, child-safe eco-friendly cleaning solutions at no extra cost.
+                    </p>
+                </div>
+
+                <!-- Pillar 3 -->
+                <div class="bg-white p-7 rounded-3xl border border-slate-200/80 shadow-card">
+                    <div class="w-12 h-12 rounded-2xl bg-brand-50 text-brand-600 flex items-center justify-center text-xl mb-5">
+                        <i class="fa-solid fa-sliders"></i>
+                    </div>
+                    <h3 class="font-heading font-bold text-lg text-brand-950 mb-2">Regular or One-Off</h3>
+                    <p class="text-sm text-slate-600 leading-relaxed">
+                        No rigid lock-in contracts. Book a single deep clean, an end-of-tenancy blitz, or set up a convenient weekly or fortnightly schedule.
+                    </p>
+                </div>
+
+                <!-- Pillar 4 -->
+                <div class="bg-white p-7 rounded-3xl border border-slate-200/80 shadow-card">
+                    <div class="w-12 h-12 rounded-2xl bg-brand-50 text-brand-600 flex items-center justify-center text-xl mb-5">
+                        <i class="fa-solid fa-clock"></i>
+                    </div>
+                    <h3 class="font-heading font-bold text-lg text-brand-950 mb-2">Available 7 Days a Week</h3>
+                    <p class="text-sm text-slate-600 leading-relaxed">
+                        Busy weekday schedule? We operate Monday through Sunday, including weekend and evening appointments for homes and businesses.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact & Footer Section -->
+    <footer id="contact" class="bg-brand-950 text-white pt-20 pb-10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            
+            <!-- Top Contact Banner -->
+            <div class="bg-gradient-to-r from-brand-700 to-brand-600 rounded-3xl p-8 sm:p-10 mb-16 shadow-xl flex flex-col lg:flex-row items-center justify-between gap-8">
+                <div class="text-center lg:text-left">
+                    <h2 class="font-heading font-extrabold text-2xl sm:text-3xl text-white mb-2">Ready for a Sparkling Clean Space?</h2>
+                    <p class="text-brand-100 text-sm sm:text-base">Get in touch today for a fast, friendly, no-obligation quote anywhere in Cheshire East.</p>
+                </div>
+                <div class="flex flex-col sm:flex-row items-center gap-4 w-full lg:w-auto">
+                    <a href="https://wa.me/447979064139?text=Hi%20Tinlo%20Cleaning!%20I%20would%20like%20to%20book%20a%20clean." target="_blank" rel="noopener" class="w-full sm:w-auto px-6 py-4 rounded-2xl bg-mint-500 hover:bg-mint-600 text-white font-bold text-sm flex items-center justify-center gap-2.5 shadow-lg transition">
+                        <i class="fa-brands fa-whatsapp text-xl"></i>
+                        <span>WhatsApp Us Now</span>
+                    </a>
+                    <a href="mailto:tngwerume89@gmail.com?subject=Cleaning%20Enquiry%20-%20Tinlo%20Cleaning" class="w-full sm:w-auto px-6 py-4 rounded-2xl bg-white text-brand-950 hover:bg-brand-50 font-bold text-sm flex items-center justify-center gap-2.5 transition">
+                        <i class="fa-solid fa-envelope text-brand-600"></i>
+                        <span>Email Us</span>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Main Footer Columns -->
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-10 pb-14 border-b border-brand-900">
+                
+                <!-- Col 1: Brand -->
+                <div>
+                    <div class="flex items-center gap-3 mb-5">
+                        <div class="w-10 h-10 rounded-xl bg-brand-600 flex items-center justify-center text-white">
+                            <i class="fa-solid fa-sparkles text-lg"></i>
+                        </div>
+                        <div>
+                            <span class="font-heading font-extrabold text-xl tracking-tight text-white block leading-none">TINLO</span>
+                            <span class="font-heading font-bold text-[11px] tracking-[0.2em] text-brand-400 block mt-0.5">CLEANING</span>
+                        </div>
+                    </div>
+                    <p class="text-brand-200 text-sm leading-relaxed mb-4">
+                        Professional Residential & Commercial Cleaning Services based in Cheshire East. Fully insured, vetted, and committed to spotless results.
+                    </p>
+                    <p class="text-xs text-brand-400 font-semibold">
+                        <i class="fa-solid fa-calendar-check mr-1.5 text-mint-400"></i> Open Monday – Sunday (7 Days a Week)
+                    </p>
+                </div>
+
+                <!-- Col 2: Direct Contact -->
+                <div>
+                    <h3 class="font-heading font-bold text-base text-white mb-4">Call or WhatsApp</h3>
+                    <ul class="space-y-3 text-sm text-brand-200">
+                        <li>
+                            <a href="tel:+447979064139" class="hover:text-white transition flex items-center gap-2.5">
+                                <i class="fa-solid fa-phone text-brand-400 w-4"></i>
+                                <span>+44 7979 064139</span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="tel:+447581231929" class="hover:text-white transition flex items-center gap-2.5">
+                                <i class="fa-solid fa-phone text-brand-400 w-4"></i>
+                                <span>+44 7581 231929</span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://wa.me/447979064139" target="_blank" rel="noopener" class="hover:text-mint-400 transition flex items-center gap-2.5">
+                                <i class="fa-brands fa-whatsapp text-mint-400 w-4 text-base"></i>
+                                <span>WhatsApp: +44 7979 064139</span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="mailto:tngwerume89@gmail.com" class="hover:text-white transition flex items-center gap-2.5 break-all">
+                                <i class="fa-solid fa-envelope text-brand-400 w-4"></i>
+                                <span>tngwerume89@gmail.com</span>
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Col 3: Services -->
+                <div>
+                    <h3 class="font-heading font-bold text-base text-white mb-4">Our Services</h3>
+                    <ul class="space-y-2.5 text-sm text-brand-200">
+                        <li><a href="#services" class="hover:text-white transition">Regular & One-Off Cleaning</a></li>
+                        <li><a href="#services" class="hover:text-white transition">Commercial & Office Cleaning</a></li>
+                        <li><a href="#services" class="hover:text-white transition">Deep Cleaning</a></li>
+                        <li><a href="#services" class="hover:text-white transition">End of Tenancy Cleaning</a></li>
+                        <li><a href="#services" class="hover:text-white transition">Carpet Cleaning</a></li>
+                    </ul>
+                </div>
+
+                <!-- Col 4: Areas Covered -->
+                <div>
+                    <h3 class="font-heading font-bold text-base text-white mb-4">Areas We Cover</h3>
+                    <ul class="grid grid-cols-2 gap-2 text-sm text-brand-200">
+                        <li><i class="fa-solid fa-check text-brand-400 text-xs mr-1.5"></i>Winsford</li>
+                        <li><i class="fa-solid fa-check text-brand-400 text-xs mr-1.5"></i>Crewe</li>
+                        <li><i class="fa-solid fa-check text-brand-400 text-xs mr-1.5"></i>Alsager</li>
+                        <li><i class="fa-solid fa-check text-brand-400 text-xs mr-1.5"></i>Sandbach</li>
+                        <li><i class="fa-solid fa-check text-brand-400 text-xs mr-1.5"></i>Knutsford</li>
+                        <li><i class="fa-solid fa-check text-brand-400 text-xs mr-1.5"></i>Macclesfield</li>
+                    </ul>
+                    <p class="text-xs text-brand-400 mt-3">& all surrounding Cheshire East towns</p>
+                </div>
+
+            </div>
+
+            <!-- Copyright Row -->
+            <div class="pt-8 flex flex-col sm:flex-row justify-between items-center gap-4 text-xs text-brand-400">
+                <p>&copy; <span id="year"></span> TINLO CLEANING. All rights reserved. Residential & Commercial Cleaning in Cheshire East.</p>
+                <div class="flex items-center gap-4">
+                    <a href="#quote" class="hover:text-white transition">Free Quote</a>
+                    <span>•</span>
+                    <a href="mailto:tngwerume89@gmail.com" class="hover:text-white transition">tngwerume89@gmail.com</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating Mobile/Desktop Quick WhatsApp Button -->
+    <a href="https://wa.me/447979064139?text=Hi%20Tinlo%20Cleaning!%20I%27d%20like%20a%20free%20quote." target="_blank" rel="noopener" aria-label="Chat on WhatsApp" class="fixed bottom-5 right-5 z-40 w-14 h-14 rounded-full bg-mint-500 hover:bg-mint-600 text-white shadow-xl flex items-center justify-center text-2xl transition-transform hover:scale-110">
+        <i class="fa-brands fa-whatsapp"></i>
+    </a>
+
+    <!-- Interactive JavaScript Logic -->
+    <script>
+        // Set current year in footer
+        document.getElementById('year').textContent = new Date().getFullYear();
+
+        // Mobile Menu Toggle
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        mobileMenuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+        document.querySelectorAll('.mobile-nav-link').forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+            });
+        });
+
+        // Quote Calculator State
+        let currentPropertyType = 'Residential';
+
+        function setPropertyType(type) {
+            currentPropertyType = type;
+            const resBtn = document.getElementById('btn-prop-res');
+            const comBtn = document.getElementById('btn-prop-com');
+            const roomsLabel = document.getElementById('rooms-label');
+            const serviceSelect = document.getElementById('service-select');
+
+            if (type === 'Residential') {
+                resBtn.className = 'prop-btn active py-3.5 px-4 rounded-xl border-2 border-brand-600 bg-brand-50 text-brand-800 font-bold text-sm flex items-center justify-center gap-2 transition';
+                comBtn.className = 'prop-btn py-3.5 px-4 rounded-xl border-2 border-slate-200 bg-white text-slate-600 hover:border-brand-300 font-bold text-sm flex items-center justify-center gap-2 transition';
+                roomsLabel.textContent = '4. Number of Bedrooms';
+                if (serviceSelect.value === 'Commercial Clean') {
+                    serviceSelect.value = 'Regular Clean';
+                }
+            } else {
+                comBtn.className = 'prop-btn active py-3.5 px-4 rounded-xl border-2 border-brand-600 bg-brand-50 text-brand-800 font-bold text-sm flex items-center justify-center gap-2 transition';
+                resBtn.className = 'prop-btn py-3.5 px-4 rounded-xl border-2 border-slate-200 bg-white text-slate-600 hover:border-brand-300 font-bold text-sm flex items-center justify-center gap-2 transition';
+                roomsLabel.textContent = '4. Number of Office Rooms / Zones';
+                serviceSelect.value = 'Commercial Clean';
+            }
+            calculateQuote();
+        }
+
+        function calculateQuote() {
+            const service = document.getElementById('service-select').value;
+            const town = document.getElementById('town-select').value;
+            const rooms = parseInt(document.getElementById('rooms-range').value, 10);
+            const eco = document.getElementById('addon-eco').checked;
+            const oven = document.getElementById('addon-oven').checked;
+            const windows = document.getElementById('addon-windows').checked;
+
+            // Base pricing logic (UK GBP guide rates)
+            let basePrice = 35;
+            let perRoomRate = 10;
+
+            switch (service) {
+                case 'Regular Clean':
+                    basePrice = 35;
+                    perRoomRate = 10;
+                    break;
+                case 'Deep Clean':
+                    basePrice = 85;
+                    perRoomRate = 22;
+                    break;
+                case 'End of Tenancy':
+                    basePrice = 110;
+                    perRoomRate = 25;
+                    break;
+                case 'Carpet Cleaning':
+                    basePrice = 45;
+                    perRoomRate = 18;
+                    break;
+                case 'Commercial Clean':
+                    basePrice = 50;
+                    perRoomRate = 15;
+                    break;
+            }
+
+            let total = basePrice + (rooms * perRoomRate);
+            if (oven) total += 35;
+            if (windows) total += 25;
+
+            // Update UI labels
+            const unitLabel = currentPropertyType === 'Residential'
+                ? (rooms === 1 ? '1 Bedroom' : `${rooms}${rooms === 6 ? '+' : ''} Bedrooms`)
+                : (rooms === 1 ? '1 Office/Room' : `${rooms}${rooms === 6 ? '+' : ''} Offices/Rooms`);
+
+            document.getElementById('rooms-display').textContent = unitLabel;
+            document.getElementById('price-estimate').textContent = `£${total}`;
+
+            // Update summary card
+            document.getElementById('summary-prop').textContent = currentPropertyType;
+            document.getElementById('summary-service').textContent = service;
+            document.getElementById('summary-rooms').textContent = unitLabel;
+            document.getElementById('summary-town').textContent = town;
+
+            const addonsList = [];
+            if (eco) addonsList.push('Eco-Friendly');
+            if (oven) addonsList.push('Oven Clean');
+            if (windows) addonsList.push('Fridge & Windows');
+            document.getElementById('summary-addons').textContent = addonsList.length > 0 ? addonsList.join(', ') : 'None';
+
+            return { total, service, town, unitLabel, addonsList };
+        }
+
+        // Pre-select service from Service Cards and scroll smoothly to Quote Estimator
+        function selectServiceAndScroll(propType, serviceName) {
+            setPropertyType(propType);
+            document.getElementById('service-select').value = serviceName;
+            calculateQuote();
+            document.getElementById('quote').scrollIntoView({ behavior: 'smooth' });
+        }
+
+        // Interactive Town Selector in Service Areas Section
+        function selectTown(townName, description) {
+            document.getElementById('active-town-title').textContent = `${townName} & Surrounding Areas`;
+            document.getElementById('active-town-desc').textContent = description;
+
+            // Sync with quote calculator dropdown
+            const townSelect = document.getElementById('town-select');
+            townSelect.value = townName;
+            calculateQuote();
+
+            // Update active visual styling on cards
+            document.querySelectorAll('.town-card').forEach(card => {
+                const heading = card.querySelector('h3').textContent.trim();
+                const iconBox = card.querySelector('div');
+                if (heading === townName) {
+                    card.className = 'town-card active group p-5 rounded-2xl border-2 border-brand-600 bg-brand-50/60 text-left transition hover:shadow-md';
+                    iconBox.className = 'w-10 h-10 rounded-xl bg-brand-600 text-white flex items-center justify-center mb-3';
+                } else {
+                    card.className = 'town-card group p-5 rounded-2xl border-2 border-slate-200 hover:border-brand-400 bg-white text-left transition hover:shadow-md';
+                    iconBox.className = 'w-10 h-10 rounded-xl bg-brand-50 text-brand-600 group-hover:bg-brand-600 group-hover:text-white flex items-center justify-center mb-3 transition';
+                }
+            });
+        }
+
+        // Build formatted quote message
+        function buildQuoteMessage() {
+            const { total, service, town, unitLabel, addonsList } = calculateQuote();
+            const name = document.getElementById('cust-name').value.trim() || 'Prospective Client';
+            const phone = document.getElementById('cust-phone').value.trim() || 'Not provided';
+            const notes = document.getElementById('cust-notes').value.trim() || 'None';
+            const addonsStr = addonsList.length > 0 ? addonsList.join(', ') : 'None';
+
+            return `Hello TINLO CLEANING! I would like to request a quote:\n\n` +
+                   `• Name: ${name}\n` +
+                   `• Contact: ${phone}\n` +
+                   `• Property Type: ${currentPropertyType}\n` +
+                   `• Service: ${service}\n` +
+                   `• Size: ${unitLabel}\n` +
+                   `• Town/Area: ${town}\n` +
+                   `• Add-ons: ${addonsStr}\n` +
+                   `• Online Guide Estimate: £${total}\n` +
+                   `• Notes: ${notes}`;
+        }
+
+        function showFeedback(message) {
+            const box = document.getElementById('feedback-box');
+            document.getElementById('feedback-text').textContent = message;
+            box.classList.remove('hidden');
+        }
+
+        // Send Quote via WhatsApp
+        function sendViaWhatsApp(phoneNumber) {
+            const message = encodeURIComponent(buildQuoteMessage());
+            const url = `https://wa.me/${phoneNumber}?text=${message}`;
+            showFeedback('Opening WhatsApp with your pre-filled quote details...');
+            window.open(url, '_blank', 'noopener');
+        }
+
+        // Send Quote via Email
+        function sendViaEmail() {
+            const { service, town } = calculateQuote();
+            const subject = encodeURIComponent(`Cleaning Quote Request - ${service} (${town}) - TINLO CLEANING`);
+            const body = encodeURIComponent(buildQuoteMessage());
+            showFeedback('Opening your email app addressed to tngwerume89@gmail.com...');
+            window.location.href = `mailto:tngwerume89@gmail.com?subject=${subject}&body=${body}`;
+        }
+
+        // Initialize default estimate on load
+        calculateQuote();
+    </script>
+</body>
+</html>
